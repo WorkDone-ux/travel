@@ -1,0 +1,50 @@
+body {
+    background: #fff;
+    color: #14213d;
+    -webkit-font-smoothing: antialiased;
+}
+.hero {
+    background: linear-gradient(180deg, rgba(10,22,48,.55) 0%, rgba(10,22,48,.25) 40%, rgba(10,22,48,.75) 100%), 
+    linear-gradient(160deg, #26466d 0%, #5e87ad 45%, #e9b88a 100%);
+}
+.card-lift {
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+.card-lift:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 22px 40px -18px rgba(20,33,61,.35);
+}
+.dest-card svg.scene {
+    transition: transform .6s ease;
+}
+.dest-card:hover svg.scene {
+    transform: scale(1.06);
+}
+.prayer-flags {
+    background: repeating-linear-gradient(90deg,#2b6cb0 0 40px,#f7f4ee 40px 80px,#b3261e 80px 120px,#2f855a 120px 160px,#e8a33d 160px 200px);
+}
+details summary::-webkit-details-marker {
+    display: none;
+}
+.nav-link {
+    position: relative;
+}
+.nav-link::after {
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-6px;
+    height:2px;
+    width:0;
+    background:#e8a33d;
+    transition:width .25s;
+}
+.nav-link:hover::after {
+    width:100%;
+}
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}

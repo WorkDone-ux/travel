@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Himal Trails Nepal | Treks, Tours & Cultural Journeys</title>
+  <meta name="description" content="Handcrafted treks, cultural tours and wildlife adventures across Nepal, led by local guides. Plan your Himalayan journey with Himal Trails Nepal." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"DM Sans"', 'system-ui', 'sans-serif'],
+            display: ['Fraunces', 'Georgia', 'serif'],
+          },
+          colors: {
+            ink: '#14213d',
+            crimson: { DEFAULT: '#b3261e', dark: '#8f1d17' },
+            saffron: '#e8a33d',
+            snow: '#f7f4ee',
+            pine: '#1f4d3f',
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="font-sans">
+
+  <!-- Announcement bar -->
+  <div class="bg-ink text-white text-sm">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2">
+      <p class="text-white/80">Autumn trekking season is open. Clear skies, stable weather, limited group departures.</p>
+      <a href="tel:+9779800000000" class="font-semibold text-saffron hover:text-white">+977 980-000-0000</a>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-3" aria-label="Himal Trails Nepal home">
+        <span class="grid h-11 w-11 place-items-center rounded-full bg-crimson text-white">
+          <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M2 20l7-12 4 7 2.5-4L22 20z"/><path d="M7.5 11.5l1.5 1 1.5-1"/></svg>
+        </span>
+        <span class="leading-tight">
+          <span class="block font-display text-xl font-semibold tracking-tight">Himal Trails</span>
+          <span class="block text-[11px] uppercase tracking-[.22em] text-slate-500">Nepal</span>
+        </span>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-9 text-[15px] font-medium" aria-label="Primary">
+        <a class="nav-link" href="tours.html">Tour Packages</a>
+        <a class="nav-link" href="index.html#destinations">Destinations</a>
+        <a class="nav-link" href="index.html##why-us">Why Us</a>
+        <a class="nav-link" href="index.html##reviews">Reviews</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+      </nav>
+
+      <div class="hidden lg:flex items-center gap-4">
+        <a href="contact.html" class="rounded-full bg-crimson px-6 py-3 text-sm font-semibold text-white shadow-sm hover:bg-crimson-dark transition">Plan My Trip</a>
+      </div>
+
+      <button id="menuBtn" class="lg:hidden grid h-11 w-11 place-items-center rounded-lg border border-slate-200" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <svg id="iconOpen" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg id="iconClose" class="hidden h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+
+    <div id="mobileMenu" class="hidden lg:hidden border-t border-slate-200 bg-white">
+      <nav class="px-4 py-4 flex flex-col gap-1 text-base font-medium" aria-label="Mobile">
+        <a class="rounded-lg px-3 py-3 hover:bg-snow" href="tours.html">Tour Packages</a>
+        <a class="rounded-lg px-3 py-3 hover:bg-snow" href="index.html#destinations">Destinations</a>
+        <a class="rounded-lg px-3 py-3 hover:bg-snow" href="index.html#why-us">Why Us</a>
+        <a class="rounded-lg px-3 py-3 hover:bg-snow" href="index.html#reviews">Reviews</a>
+        <a class="rounded-lg px-3 py-3 hover:bg-snow" href="contact.html">Contact</a>
+        <a href="contact.html" class="mt-2 rounded-full bg-crimson px-6 py-3 text-center font-semibold text-white">Plan My Trip</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="hero relative overflow-hidden text-white">
+      <!-- mountain skyline -->
+      <svg class="absolute inset-x-0 bottom-0 w-full h-[46%] min-h-[220px]" viewBox="0 0 1440 400" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 400V250l120-70 90 60 150-130 130 110 110-60 170-120 190 160 120-80 160 90 140-70 150 80v280z" fill="#1b2f4f" opacity=".55"/>
+        <path d="M0 400V300l140-90 100 70 170-150 160 130 120-60 180-130 160 170 140-100 130 90 140-70v340z" fill="#14213d" opacity=".8"/>
+        <path d="M410 130l-30 30 28-8 22 18 14-22-18-14zM838 130l-25 28 26-6 18 16 12-20z" fill="#fff" opacity=".9"/>
+      </svg>
+      <!-- YOUR HERO IMAGE: save your photo as images/hero.jpg (wide landscape, at least 1920px wide).
+           If the file isn't found, this whole block removes itself and the illustration shows instead. -->
+      <div class="absolute inset-0">
+        <img src="images/hero.jpg" alt="Himalayan peaks above a Nepali valley" fetchpriority="high"
+             class="h-full w-full object-cover" onerror="this.parentElement.remove()" />
+        <div class="absolute inset-0 bg-gradient-to-b from-ink/60 via-ink/25 to-ink/75"></div>
+      </div>
+      <div class="prayer-flags absolute left-0 right-0 top-0 h-1.5 opacity-90"></div>
+
+      <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-20 pb-40 sm:pt-28 sm:pb-52 lg:pt-36 lg:pb-64">
+        <p class="inline-flex items-center gap-2 rounded-full border border-white/30 bg-white/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-[.18em] backdrop-blur">
+          <span class="h-1.5 w-1.5 rounded-full bg-saffron"></span> Locally owned · Licensed in Nepal
+        </p>
+        <h1 class="mt-6 max-w-4xl font-display text-4xl sm:text-6xl lg:text-7xl font-semibold leading-[1.05] tracking-tight">
+          Walk where the world's highest mountains meet ancient living culture.
+        </h1>
+        <p class="mt-6 max-w-2xl text-lg sm:text-xl text-white/85 leading-relaxed">
+          From Everest trails to the lakeside calm of Pokhara and the birthplace of Buddha, we design Nepal journeys around you, guided by people who call these mountains home.
+        </p>
+        <div class="mt-9 flex flex-col sm:flex-row gap-3 sm:gap-4">
+          <a href="#packages" class="inline-flex items-center justify-center gap-2 rounded-full bg-crimson px-8 py-4 text-base font-semibold shadow-lg shadow-black/20 hover:bg-crimson-dark transition">
+            Explore Tours
+            <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a href="#contact" class="inline-flex items-center justify-center rounded-full border border-white/50 bg-white/10 px-8 py-4 text-base font-semibold backdrop-blur hover:bg-white hover:text-ink transition">Talk to an Expert</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEARCH BAR (overlaps hero) -->
+    <section class="relative z-10 -mt-24 sm:-mt-28 px-4 sm:px-6 lg:px-8" aria-label="Search tours">
+      <form action="#packages" class="mx-auto max-w-6xl rounded-2xl bg-white p-4 sm:p-6 shadow-2xl shadow-slate-900/15 ring-1 ring-slate-200">
+        <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-[1.3fr_1fr_1fr_auto] lg:items-end">
+          <div>
+            <label for="dest" class="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-slate-500">Destination</label>
+            <select id="dest" class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3.5 text-[15px] focus:border-crimson focus:outline-none focus:ring-2 focus:ring-crimson/20">
+              <option>Anywhere in Nepal</option>
+              <option>Everest Region</option>
+              <option>Annapurna Region</option>
+              <option>Langtang Valley</option>
+              <option>Kathmandu Valley</option>
+              <option>Pokhara</option>
+              <option>Chitwan National Park</option>
+              <option>Lumbini</option>
+            </select>
+          </div>
+          <div>
+            <label for="type" class="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-slate-500">Trip type</label>
+            <select id="type" class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3.5 text-[15px] focus:border-crimson focus:outline-none focus:ring-2 focus:ring-crimson/20">
+              <option>Any</option>
+              <option>Trekking</option>
+              <option>Cultural tour</option>
+              <option>Wildlife safari</option>
+              <option>Pilgrimage</option>
+              <option>Family holiday</option>
+            </select>
+          </div>
+          <div>
+            <label for="month" class="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-slate-500">Travel month</label>
+            <select id="month" class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3.5 text-[15px] focus:border-crimson focus:outline-none focus:ring-2 focus:ring-crimson/20">
+              <option>Flexible</option>
+              <option>March – May (Spring)</option>
+              <option>June – August (Monsoon)</option>
+              <option>September – November (Autumn)</option>
+              <option>December – February (Winter)</option>
+            </select>
+          </div>
+          <button type="submit" class="w-full lg:w-auto rounded-xl bg-ink px-8 py-3.5 text-[15px] font-semibold text-white hover:bg-crimson transition sm:col-span-2 lg:col-span-1">Search Tours</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- TRUST STRIP -->
+    <section class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-16 pb-4">
+      <dl class="grid grid-cols-2 gap-8 text-center lg:grid-cols-4">
+        <div><dt class="text-sm text-slate-500">Years guiding in Nepal</dt><dd class="mt-1 font-display text-4xl font-semibold text-crimson">15+</dd></div>
+        <div><dt class="text-sm text-slate-500">Travelers hosted</dt><dd class="mt-1 font-display text-4xl font-semibold text-crimson">4,800+</dd></div>
+        <div><dt class="text-sm text-slate-500">Local licensed guides</dt><dd class="mt-1 font-display text-4xl font-semibold text-crimson">40</dd></div>
+        <div><dt class="text-sm text-slate-500">Average traveler rating</dt><dd class="mt-1 font-display text-4xl font-semibold text-crimson">4.9 / 5</dd></div>
+      </dl>
+    </section>
+
+    <!-- FEATURED PACKAGES -->
+    <section id="packages" class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20 sm:py-24 scroll-mt-20">
+      <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+        <div class="max-w-2xl">
+          <p class="text-sm font-semibold uppercase tracking-[.2em] text-crimson">Featured packages</p>
+          <h2 class="mt-3 font-display text-3xl sm:text-5xl font-semibold tracking-tight">Journeys our travelers love most</h2>
+          <p class="mt-4 text-lg text-slate-600">Every itinerary includes a licensed local guide, permits, accommodation and airport transfers. Customize anything.</p>
+        </div>
+        <a href="#contact" class="inline-flex items-center gap-2 font-semibold text-crimson hover:text-crimson-dark">
+          View all tours
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+
+      <div class="mt-12 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+
+        <!-- Package 1 -->
+        <article class="card-lift overflow-hidden rounded-2xl bg-white ring-1 ring-slate-200">
+          <div class="relative h-56 bg-gradient-to-b from-[#3d6a94] via-[#7ea4c4] to-[#f1c99c]">
+            <svg class="absolute inset-0 h-full w-full" viewBox="0 0 400 224" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+              <circle cx="320" cy="50" r="20" fill="#fff4d6" opacity=".9"/>
+              <path d="M0 224V150l60-50 40 30 70-80 60 70 50-40 120 90v54z" fill="#27476b"/>
+              <path d="M0 224V180l80-40 60 30 80-60 70 50 110-30v94z" fill="#14213d"/>
+              <path d="M170 90l-14 18 14-4 12 8 8-12z" fill="#fff"/>
+            </svg>
+            <!-- YOUR IMAGE: put your photo at images/everest-base-camp.jpg (or change the src below).
+                 If the file isn't found, the illustration behind it stays visible. -->
+            <img src="images/everest-base-camp.jpg" alt="Trekkers on the trail to Everest Base Camp" loading="lazy"
+                 class="absolute inset-0 h-full w-full object-cover" onerror="this.remove()" />
+            <span class="absolute left-4 top-4 rounded-full bg-white px-3 py-1 text-xs font-semibold text-ink">Best seller</span>
+          </div>
+          <div class="p-6">
+            <p class="text-xs font-semibold uppercase tracking-wider text-slate-500">Everest Region · Trekking</p>
+            <h3 class="mt-2 font-display text-2xl font-semibold">Everest Base Camp Trek</h3>
+            <p class="mt-3 text-slate-600">Follow the classic Khumbu trail through Sherpa villages and monasteries to the foot of the world's highest peak at 5,364 m.</p>
+            <ul class="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-sm text-slate-600">
+              <li class="flex items-center gap-1.5"><svg class="h-4 w-4 text-saffron" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path stroke-linecap="round" d="M12 7v5l3 2"/></svg>14 days</li>
+              <li class="flex items-center gap-1.5"><svg class="h-4 w-4 text-saffron" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 20l6-10 4 6 3-4 5 8z"/></svg>Challenging</li>
+              <li class="flex items-center gap-1.5"><svg class="h-4 w-4 text-saffron" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" d="M17 20v-2a4 4 0 00-4-4H7a4 4 0 00-4 4v2M10 10a4 4 0 100-8 4 4 0 000 8z"/></svg>2–12 people</li>
+            </ul>
+            <div class="mt-6 flex items-center justify-between border-t border-slate-100 pt-5">
+              <p class="text-sm text-slate-500">From <span class="font-display text-2xl font-semibold text-ink">$1,450</span> <span class="text-slate-500">/ person</span></p>
+              <a href="#contact" class="rounded-full border border-ink px-5 py-2.5 text-sm font-semibold hover:bg-ink hover:text-white transition">Details</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Package 2 -->
+        <article class="card-lift overflow-hidden rounded-2xl bg-white ring-1 ring-slate-200">
+          <div class="relative h-56 bg-gradient-to-b from-[#2e5d73] via-[#8ab9b0] to-[#f4d7a8]">
+            <svg class="absolute inset-0 h-full w-full" viewBox="0 0 400 224" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+              <path d="M0 224V130l50-40 50 30 60-70 80 70 60-30 100 60v74z" fill="#2c6258"/>
+              <path d="M0 224V170l70-30 80 20 90-40 160 60v44z" fill="#1f4d3f"/>
+              <path d="M140 50l-12 16 12-3 10 6 6-10z" fill="#fff" opacity=".95"/>
+            </svg>
+            <span class="absolute left-4 top-4 rounded-full bg-white px-3 py-1 text-xs font-semibold text-ink">Most scenic</span>
+          </div>
+          <div class="p-6">
+            <p class="text-xs font-semibold uppercase tracking-wider text-slate-500">Annapurna Region · Trekking</p>
+            <h3 class="mt-2 font-display text-2xl font-semibold">Annapurna Circuit</h3>
+            <p class="mt-3 text-slate-600">Cross Thorong La pass at 5,416 m, passing rice terraces, alpine forests and the high desert landscapes of Mustang's edge.</p>
+            <ul class="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-sm text-slate-600">
+              <li class="flex items-center gap-1.5"><svg class="h-4 w-4 text-saffron" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path stroke-linecap="round" d="M12 7v5l3 2"/></svg>16 days</li>
+              <li class="flex items-center gap-1.5"><svg class="h-4 w-4 text-saffron" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 20l6-10 4 6 3-4 5 8z"/></svg>Challenging</li>
+              <li class="flex items-center gap-1.5"><svg class="h-4 w-4 text-saffron" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" d="M17 20v-2a4 4 0 00-4-4H7a4 4 0 00-4 4v2M10 10a4 4 0 100-8 4 4 0 000 8z"/></svg>2–12 people</li>
+            </ul>
+            <div class="mt-6 flex items-center justify-between border-t border-slate-100 pt-5">
+              <p class="text-sm text-slate-500">From <span class="font-display text-2xl font-semibold text-ink">$1,280</span> <span>/ person</span></p>
+              <a href="#contact" class="rounded-full border border-ink px-5 py-2.5 text-sm font-semibold hover:bg-ink hover:text-white transition">Details</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Package 3 -->
+        <article class="card-lift overflow-hidden rounded-2xl bg-white ring-1 ring-slate-200">
+          <div class="relative h-56 bg-gradient-to-b from-[#7a2a2a] via-[#d4833f] to-[#f6d58e]">
+            <svg class="absolute inset-0 h-full w-full" viewBox="0 0 400 224" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+              <path d="M0 224v-40h400v40z" fill="#4a1d1d"/>
+              <path d="M165 184v-30h70v30z" fill="#f4ecd8"/>
+              <path d="M175 154a25 25 0 0150 0z" fill="#fff"/>
+              <rect x="196" y="112" width="8" height="26" fill="#e8a33d"/>
+              <path d="M200 84l-9 28h18z" fill="#e8a33d"/>
+              <path d="M100 184v-14l15-10 15 10v14zM270 184v-14l15-10 15 10v14z" fill="#8f1d17"/>
+            </svg>
+            <span class="absolute left-4 top-4 rounded-full bg-white px-3 py-1 text-xs font-semibold text-ink">Easy pace</span>
+          </div>
+          <div class="p-6">
+            <p class="text-xs font-semibold uppercase tracking-wider text-slate-500">Kathmandu Valley · Culture</p>
+            <h3 class="mt-2 font-display text-2xl font-semibold">Kathmandu Heritage Tour</h3>
+            <p class="mt-3 text-slate-600">Explore Boudhanath, Pashupatinath, Swayambhunath and the old royal squares of Patan and Bhaktapur with a historian guide.</p>
+            <ul class="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-sm text-slate-600">
+              <li class="flex items-center gap-1.5"><svg class="h-4 w-4 text-saffron" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path stroke-linecap="round" d="M12 7v5l3 2"/></svg>5 days</li>
+              <li class="flex items-center gap-1.5"><svg class="h-4 w-4 text-saffron" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 20l6-10 4 6 3-4 5 8z"/></svg>Easy</li>
+              <li class="flex items-center gap-1.5"><svg class="h-4 w-4 text-saffron" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" d="M17 20v-2a4 4 0 00-4-4H7a4 4 0 00-4 4v2M10 10a4 4 0 100-8 4 4 0 000 8z"/></svg>1–15 people</li>
+            </ul>
+            <div class="mt-6 flex items-center justify-between border-t border-slate-100 pt-5">
+              <p class="text-sm text-slate-500">From <span class="font-display text-2xl font-semibold text-ink">$520</span> <span>/ person</span></p>
+              <a href="#contact" class="rounded-full border border-ink px-5 py-2.5 text-sm font-semibold hover:bg-ink hover:text-white transition">Details</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Package 4 -->
+        <article class="card-lift overflow-hidden rounded-2xl bg-white ring-1 ring-slate-200">
+          <div class="relative h-56 bg-gradient-to-b from-[#1c5d5a] via-[#5fa6a0] to-[#cfe6c7]">
+            <svg class="absolute inset-0 h-full w-full" viewBox="0 0 400 224" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+              <path d="M0 110l60-30 50 20 70-45 80 55 60-25 80 40v99H0z" fill="#3f7e86" opacity=".7"/>
+              <path d="M0 150h400v74H0z" fill="#1f6f78"/>
+              <path d="M0 160c40-8 60 8 100 0s60-8 100 0 60 8 100 0 70-8 100 0" stroke="#bfe7e2" stroke-width="2" fill="none" opacity=".7"/>
+              <path d="M230 160l24-26 24 26z" fill="#e8a33d"/><path d="M254 134v26" stroke="#14213d" stroke-width="2"/>
+            </svg>
+            <span class="absolute left-4 top-4 rounded-full bg-white px-3 py-1 text-xs font-semibold text-ink">Family friendly</span>
+          </div>
+          <div class="p-6">
+            <p class="text-xs font-semibold uppercase tracking-wider text-slate-500">Pokhara · Adventure</p>
+            <h3 class="mt-2 font-display text-2xl font-semibold">Pokhara Lakeside Escape</h3>
+            <p class="mt-3 text-slate-600">Sunrise at Sarangkot, boating on Phewa Lake, paragliding over the valley and a gentle foothill trek with Annapurna views.</p>
+            <ul class="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-sm text-slate-600">
+              <li class="flex items-center gap-1.5"><svg class="h-4 w-4 text-saffron" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path stroke-linecap="round" d="M12 7v5l3 2"/></svg>6 days</li>
+              <li class="flex items-center gap-1.5"><svg class="h-4 w-4 text-saffron" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 20l6-10 4 6 3-4 5 8z"/></svg>Easy–Moderate</li>
+              <li class="flex items-center gap-1.5"><svg class="h-4 w-4 text-saffron" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" d="M17 20v-2a4 4 0 00-4-4H7a4 4 0 00-4 4v2M10 10a4 4 0 100-8 4 4 0 000 8z"/></svg>1–10 people</li>
+            </ul>
+            <div class="mt-6 flex items-center justify-between border-t border-slate-100 pt-5">
+              <p class="text-sm text-slate-500">From <span class="font-display text-2xl font-semibold text-ink">$640</span> <span>/ person</span></p>
+              <a href="#contact" class="rounded-full border border-ink px-5 py-2.5 text-sm font-semibold hover:bg-ink hover:text-white transition">Details</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Package 5 -->
+        <article class="card-lift overflow-hidden rounded-2xl bg-white ring-1 ring-slate-200">
+          <div class="relative h-56 bg-gradient-to-b from-[#3a5a2a] via-[#9bb35c] to-[#f3df9a]">
+            <svg class="absolute inset-0 h-full w-full" viewBox="0 0 400 224" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+              <g fill="#2b4a1f"><path d="M30 224v-70l-22 0 32-46 32 46-22 0v70z"/><path d="M110 224v-90l-26 0 38-56 38 56-26 0v90z"/><path d="M300 224v-80l-24 0 36-52 36 52-24 0v80z"/><path d="M360 224v-60l-18 0 26-38 26 38-18 0v60z"/></g>
+              <path d="M0 224v-24c60-14 120 6 200-6s140 6 200-4v34z" fill="#1d3a15"/>
+              <ellipse cx="215" cy="190" rx="34" ry="14" fill="#7d7a73"/><circle cx="244" cy="180" r="10" fill="#7d7a73"/><path d="M252 182l16 6" stroke="#5f5c56" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+            <span class="absolute left-4 top-4 rounded-full bg-white px-3 py-1 text-xs font-semibold text-ink">Wildlife</span>
+          </div>
+          <div class="p-6">
+            <p class="text-xs font-semibold uppercase tracking-wider text-slate-500">Chitwan National Park · Safari</p>
+            <h3 class="mt-2 font-display text-2xl font-semibold">Chitwan Jungle Safari</h3>
+            <p class="mt-3 text-slate-600">Jeep and canoe safaris, birdwatching and a Tharu village homestay in search of rhinos, deer and, with luck, Bengal tigers.</p>
+            <ul class="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-sm text-slate-600">
+              <li class="flex items-center gap-1.5"><svg class="h-4 w-4 text-saffron" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path stroke-linecap="round" d="M12 7v5l3 2"/></svg>4 days</li>
+              <li class="flex items-center gap-1.5"><svg class="h-4 w-4 text-saffron" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 20l6-10 4 6 3-4 5 8z"/></svg>Easy</li>
+              <li class="flex items-center gap-1.5"><svg class="h-4 w-4 text-saffron" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" d="M17 20v-2a4 4 0 00-4-4H7a4 4 0 00-4 4v2M10 10a4 4 0 100-8 4 4 0 000 8z"/></svg>1–12 people</li>
+            </ul>
+            <div class="mt-6 flex items-center justify-between border-t border-slate-100 pt-5">
+              <p class="text-sm text-slate-500">From <span class="font-display text-2xl font-semibold text-ink">$410</span> <span>/ person</span></p>
+              <a href="#contact" class="rounded-full border border-ink px-5 py-2.5 text-sm font-semibold hover:bg-ink hover:text-white transition">Details</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Package 6 -->
+        <article class="card-lift overflow-hidden rounded-2xl bg-white ring-1 ring-slate-200">
+          <div class="relative h-56 bg-gradient-to-b from-[#6b4a8f] via-[#d889a1] to-[#fbd9a6]">
+            <svg class="absolute inset-0 h-full w-full" viewBox="0 0 400 224" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+              <path d="M0 224V150l50-30 60 20 60-50 70 40 60-30 100 50v74z" fill="#4a3366"/>
+              <path d="M0 224V185l80-20 70 14 90-24 160 30v39z" fill="#2b1d3f"/>
+              <path d="M60 100h280" stroke="#14213d" stroke-width="1.5"/>
+              <g><path d="M80 100l8 22 8-22z" fill="#2b6cb0"/><path d="M112 100l8 22 8-22z" fill="#f7f4ee"/><path d="M144 100l8 22 8-22z" fill="#b3261e"/><path d="M176 100l8 22 8-22z" fill="#2f855a"/><path d="M208 100l8 22 8-22z" fill="#e8a33d"/><path d="M240 100l8 22 8-22z" fill="#2b6cb0"/><path d="M272 100l8 22 8-22z" fill="#f7f4ee"/></g>
+            </svg>
+            <span class="absolute left-4 top-4 rounded-full bg-white px-3 py-1 text-xs font-semibold text-ink">Off the beaten path</span>
+          </div>
+          <div class="p-6">
+            <p class="text-xs font-semibold uppercase tracking-wider text-slate-500">Langtang Valley · Trekking</p>
+            <h3 class="mt-2 font-display text-2xl font-semibold">Langtang Valley Trek</h3>
+            <p class="mt-3 text-slate-600">A quieter Himalayan classic close to Kathmandu, with Tamang culture, yak cheese, glacier views and Kyanjin Ri summit.</p>
+            <ul class="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-sm text-slate-600">
+              <li class="flex items-center gap-1.5"><svg class="h-4 w-4 text-saffron" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path stroke-linecap="round" d="M12 7v5l3 2"/></svg>9 days</li>
+              <li class="flex items-center gap-1.5"><svg class="h-4 w-4 text-saffron" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 20l6-10 4 6 3-4 5 8z"/></svg>Moderate</li>
+              <li class="flex items-center gap-1.5"><svg class="h-4 w-4 text-saffron" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" d="M17 20v-2a4 4 0 00-4-4H7a4 4 0 00-4 4v2M10 10a4 4 0 100-8 4 4 0 000 8z"/></svg>2–10 people</li>
+            </ul>
+            <div class="mt-6 flex items-center justify-between border-t border-slate-100 pt-5">
+              <p class="text-sm text-slate-500">From <span class="font-display text-2xl font-semibold text-ink">$760</span> <span>/ person</span></p>
+              <a href="#contact" class="rounded-full border border-ink px-5 py-2.5 text-sm font-semibold hover:bg-ink hover:text-white transition">Details</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- POPULAR DESTINATIONS -->
+    <section id="destinations" class="bg-snow py-20 sm:py-24 scroll-mt-20">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="mx-auto max-w-2xl text-center">
+          <p class="text-sm font-semibold uppercase tracking-[.2em] text-crimson">Popular destinations</p>
+          <h2 class="mt-3 font-display text-3xl sm:text-5xl font-semibold tracking-tight">Eight places, one unforgettable country</h2>
+          <p class="mt-4 text-lg text-slate-600">Nepal packs eight of the world's fourteen 8,000 m peaks, jungle plains and sacred sites into a country smaller than many US states.</p>
+        </div>
+
+        <div class="mt-12 grid auto-rows-[220px] gap-5 sm:grid-cols-2 lg:grid-cols-4">
+
+          <a href="#contact" class="dest-card group relative overflow-hidden rounded-2xl sm:col-span-2 lg:row-span-2 lg:col-span-2 lg:auto-rows-auto bg-gradient-to-b from-[#26466d] via-[#6f98bd] to-[#f0c391]">
+            <svg class="scene absolute inset-0 h-full w-full" viewBox="0 0 600 460" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><circle cx="470" cy="90" r="30" fill="#fff4d6" opacity=".9"/><path d="M0 460V280l90-80 70 50 120-150 100 120 80-60 140 130v170z" fill="#27476b"/><path d="M0 460V350l120-70 100 60 130-100 110 80 140-60v240z" fill="#14213d"/><path d="M270 130l-26 34 26-8 22 16 14-22z" fill="#fff"/></svg>
+            <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent"></div>
+            <div class="absolute bottom-0 p-6 text-white">
+              <p class="text-xs font-semibold uppercase tracking-wider text-saffron">Khumbu</p>
+              <h3 class="font-display text-3xl font-semibold">Everest Region</h3>
+              <p class="mt-1 max-w-sm text-sm text-white/85">Sherpa culture, Tengboche Monastery and the world's highest peak.</p>
+            </div>
+          </a>
+
+          <a href="#contact" class="dest-card group relative overflow-hidden rounded-2xl bg-gradient-to-b from-[#2e5d73] via-[#8ab9b0] to-[#f4d7a8]">
+            <svg class="scene absolute inset-0 h-full w-full" viewBox="0 0 300 220" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 220V120l50-40 40 30 50-60 60 60 40-30 60 50v90z" fill="#2c6258"/><path d="M0 220V170l80-30 60 20 80-30 80 30v60z" fill="#1f4d3f"/></svg>
+            <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent"></div>
+            <div class="absolute bottom-0 p-5 text-white"><h3 class="font-display text-2xl font-semibold">Annapurna</h3><p class="text-sm text-white/85">Circuit, Sanctuary & Poon Hill</p></div>
+          </a>
+
+          <a href="#contact" class="dest-card group relative overflow-hidden rounded-2xl bg-gradient-to-b from-[#7a2a2a] via-[#d4833f] to-[#f6d58e]">
+            <svg class="scene absolute inset-0 h-full w-full" viewBox="0 0 300 220" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 220v-36h300v36z" fill="#4a1d1d"/><path d="M110 184v-34h80v34z" fill="#f4ecd8"/><path d="M120 150a30 30 0 0160 0z" fill="#fff"/><rect x="146" y="104" width="8" height="26" fill="#e8a33d"/><path d="M150 76l-9 28h18z" fill="#e8a33d"/></svg>
+            <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent"></div>
+            <div class="absolute bottom-0 p-5 text-white"><h3 class="font-display text-2xl font-semibold">Kathmandu</h3><p class="text-sm text-white/85">Temples, markets & UNESCO sites</p></div>
+          </a>
+
+          <a href="#contact" class="dest-card group relative overflow-hidden rounded-2xl bg-gradient-to-b from-[#1c5d5a] via-[#5fa6a0] to-[#cfe6c7]">
+            <svg class="scene absolute inset-0 h-full w-full" viewBox="0 0 300 220" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 100l50-30 50 20 60-40 70 50 70-20v140H0z" fill="#3f7e86" opacity=".7"/><path d="M0 140h300v80H0z" fill="#1f6f78"/><path d="M0 155c30-8 50 8 80 0s50-8 80 0 50 8 80 0 40-6 60 0" stroke="#bfe7e2" stroke-width="2" fill="none"/></svg>
+            <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent"></div>
+            <div class="absolute bottom-0 p-5 text-white"><h3 class="font-display text-2xl font-semibold">Pokhara</h3><p class="text-sm text-white/85">Lakes, paragliding & mountain views</p></div>
+          </a>
+
+          <a href="#contact" class="dest-card group relative overflow-hidden rounded-2xl bg-gradient-to-b from-[#3a5a2a] via-[#9bb35c] to-[#f3df9a]">
+            <svg class="scene absolute inset-0 h-full w-full" viewBox="0 0 300 220" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><g fill="#2b4a1f"><path d="M30 220v-70l-20 0 30-44 30 44-20 0v70z"/><path d="M230 220v-90l-24 0 36-54 36 54-24 0v90z"/></g><path d="M0 220v-20c50-10 100 4 150-4s100 4 150-2v26z" fill="#1d3a15"/></svg>
+            <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent"></div>
+            <div class="absolute bottom-0 p-5 text-white"><h3 class="font-display text-2xl font-semibold">Chitwan</h3><p class="text-sm text-white/85">Rhinos, tigers & Tharu culture</p></div>
+          </a>
+
+          <a href="#contact" class="dest-card group relative overflow-hidden rounded-2xl bg-gradient-to-b from-[#b0852a] via-[#e8b85d] to-[#fbeac0]">
+            <svg class="scene absolute inset-0 h-full w-full" viewBox="0 0 300 220" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 220v-30h300v30z" fill="#7a5a14"/><path d="M95 190v-40h110v40z" fill="#f7f4ee"/><path d="M105 150c0-30 20-44 45-44s45 14 45 44z" fill="#fff"/><path d="M150 106V74" stroke="#b3261e" stroke-width="4"/></svg>
+            <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent"></div>
+            <div class="absolute bottom-0 p-5 text-white"><h3 class="font-display text-2xl font-semibold">Lumbini</h3><p class="text-sm text-white/85">Birthplace of Lord Buddha</p></div>
+          </a>
+
+          <a href="#contact" class="dest-card group relative overflow-hidden rounded-2xl bg-gradient-to-b from-[#6b4a8f] via-[#d889a1] to-[#fbd9a6]">
+            <svg class="scene absolute inset-0 h-full w-full" viewBox="0 0 300 220" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 220V130l40-30 50 20 60-50 60 40 40-20 50 40v90z" fill="#4a3366"/><path d="M0 220V175l70-20 70 12 70-22 90 24v51z" fill="#2b1d3f"/></svg>
+            <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent"></div>
+            <div class="absolute bottom-0 p-5 text-white"><h3 class="font-display text-2xl font-semibold">Langtang</h3><p class="text-sm text-white/85">Glacier valley close to Kathmandu</p></div>
+          </a>
+
+          <a href="#contact" class="dest-card group relative overflow-hidden rounded-2xl bg-gradient-to-b from-[#3d4a6b] via-[#b89674] to-[#f1dcb4]">
+            <svg class="scene absolute inset-0 h-full w-full" viewBox="0 0 300 220" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 220V110l50 20 50-40 60 50 50-30 90 40v80z" fill="#7a5f45"/><path d="M0 220V160l80 10 80-30 140 30v50z" fill="#4e3a2a"/></svg>
+            <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent"></div>
+            <div class="absolute bottom-0 p-5 text-white"><h3 class="font-display text-2xl font-semibold">Upper Mustang</h3><p class="text-sm text-white/85">The hidden Kingdom of Lo</p></div>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section id="why-us" class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20 sm:py-24 scroll-mt-20">
+      <div class="grid gap-14 lg:grid-cols-[1fr_1.35fr] lg:items-start">
+        <div class="lg:sticky lg:top-28">
+          <p class="text-sm font-semibold uppercase tracking-[.2em] text-crimson">Why choose Himal Trails</p>
+          <h2 class="mt-3 font-display text-3xl sm:text-5xl font-semibold tracking-tight">Travel planned by people who live here</h2>
+          <p class="mt-5 text-lg text-slate-600 leading-relaxed">We are a Nepali-owned team, not a reseller. That means honest advice, fair pay for our porters and guides, and a trip that gives back to the communities you walk through.</p>
+          <a href="#contact" class="mt-8 inline-flex items-center gap-2 rounded-full bg-ink px-7 py-3.5 font-semibold text-white hover:bg-crimson transition">
+            Start planning
+            <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+
+        <div class="grid gap-6 sm:grid-cols-2">
+          <div class="rounded-2xl border border-slate-200 p-7 hover:border-crimson/40 transition">
+            <span class="grid h-12 w-12 place-items-center rounded-xl bg-crimson/10 text-crimson"><svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.500-7-10V6z"/><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4"/></svg></span>
+            <h3 class="mt-5 text-lg font-semibold">Safety comes first</h3>
+            <p class="mt-2 text-slate-600">First-aid trained guides, altitude monitoring, emergency evacuation planning and travel insurance advice on every trek.</p>
+          </div>
+          <div class="rounded-2xl border border-slate-200 p-7 hover:border-crimson/40 transition">
+            <span class="grid h-12 w-12 place-items-center rounded-xl bg-crimson/10 text-crimson"><svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" d="M17 20v-2a4 4 0 00-4-4H7a4 4 0 00-4 4v2M10 10a4 4 0 100-8 4 4 0 000 8zM21 20v-2a4 4 0 00-3-3.870M16 2.130a4 4 0 010 7.750"/></svg></span>
+            <h3 class="mt-5 text-lg font-semibold">Local licensed guides</h3>
+            <p class="mt-2 text-slate-600">Government-licensed guides who grew up in the regions you visit and speak English, with stories you won't find in a guidebook.</p>
+          </div>
+          <div class="rounded-2xl border border-slate-200 p-7 hover:border-crimson/40 transition">
+            <span class="grid h-12 w-12 place-items-center rounded-xl bg-crimson/10 text-crimson"><svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16v10H4zM4 11h16M9 15h2"/></svg></span>
+            <h3 class="mt-5 text-lg font-semibold">Clear, honest pricing</h3>
+            <p class="mt-2 text-slate-600">One price that covers permits, transport, lodging and guides. No surprise fees and flexible payment terms.</p>
+          </div>
+          <div class="rounded-2xl border border-slate-200 p-7 hover:border-crimson/40 transition">
+            <span class="grid h-12 w-12 place-items-center rounded-xl bg-crimson/10 text-crimson"><svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-5.300-7-11a7 7 0 0114 0c0 5.700-7 11-7 11z"/><circle cx="12" cy="10" r="2.500"/></svg></span>
+            <h3 class="mt-5 text-lg font-semibold">Fully customizable</h3>
+            <p class="mt-2 text-slate-600">Shorter, longer, private or with family. Tell us your pace and interests and we'll shape the route around them.</p>
+          </div>
+          <div class="rounded-2xl border border-slate-200 p-7 hover:border-crimson/40 transition">
+            <span class="grid h-12 w-12 place-items-center rounded-xl bg-crimson/10 text-crimson"><svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21c-4-3-8-6-8-11a4.500 4.500 0 018-2.800A4.500 4.500 0 0120 10c0 5-4 8-8 11z"/></svg></span>
+            <h3 class="mt-5 text-lg font-semibold">Responsible tourism</h3>
+            <p class="mt-2 text-slate-600">Fair wages and proper gear for porters, plastic-free trails and a share of every booking supporting village schools.</p>
+          </div>
+          <div class="rounded-2xl border border-slate-200 p-7 hover:border-crimson/40 transition">
+            <span class="grid h-12 w-12 place-items-center rounded-xl bg-crimson/10 text-crimson"><svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5h18v12H8l-5 4z"/></svg></span>
+            <h3 class="mt-5 text-lg font-semibold">24/7 support</h3>
+            <p class="mt-2 text-slate-600">A real person on WhatsApp before, during and after your trip, in Kathmandu and reachable around the clock.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="reviews" class="bg-ink py-20 sm:py-24 text-white scroll-mt-20">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="mx-auto max-w-2xl text-center">
+          <p class="text-sm font-semibold uppercase tracking-[.2em] text-saffron">Traveler stories</p>
+          <h2 class="mt-3 font-display text-3xl sm:text-5xl font-semibold tracking-tight">Trusted by travelers from around the world</h2>
+        </div>
+
+        <div class="mt-14 grid gap-6 lg:grid-cols-3">
+          <figure class="flex flex-col rounded-2xl bg-white/5 p-8 ring-1 ring-white/10">
+            <div class="flex gap-1 text-saffron" aria-label="5 out of 5 stars">
+              <svg class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.500l2.600 5.500 6 .8-4.400 4.200 1.100 6L10 15.100 4.700 18l1.100-6L1.400 7.800l6-.8z"/></svg>
+              <svg class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.500l2.600 5.500 6 .8-4.400 4.200 1.100 6L10 15.100 4.700 18l1.100-6L1.400 7.800l6-.8z"/></svg>
+              <svg class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.500l2.600 5.500 6 .8-4.400 4.200 1.100 6L10 15.100 4.700 18l1.100-6L1.400 7.800l6-.8z"/></svg>
+              <svg class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.500l2.600 5.500 6 .8-4.400 4.200 1.100 6L10 15.100 4.700 18l1.100-6L1.400 7.800l6-.8z"/></svg>
+              <svg class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.500l2.600 5.500 6 .8-4.400 4.200 1.100 6L10 15.100 4.700 18l1.100-6L1.400 7.800l6-.8z"/></svg>
+            </div>
+            <blockquote class="mt-5 flex-1 text-lg leading-relaxed text-white/90">
+              "Our guide Pasang knew every teahouse owner on the Everest trail. When the weather turned, he adjusted our schedule so calmly that we never felt rushed or unsafe. Reaching base camp was the best day of my life."
+            </blockquote>
+            <figcaption class="mt-6 flex items-center gap-3">
+              <span class="grid h-11 w-11 place-items-center rounded-full bg-crimson font-semibold">SM</span>
+              <span><span class="block font-semibold">Sarah M.</span><span class="block text-sm text-white/60">Everest Base Camp Trek</span></span>
+            </figcaption>
+          </figure>
+
+          <figure class="flex flex-col rounded-2xl bg-white/5 p-8 ring-1 ring-white/10">
+            <div class="flex gap-1 text-saffron" aria-label="5 out of 5 stars">
+              <svg class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.500l2.600 5.500 6 .8-4.400 4.200 1.100 6L10 15.100 4.700 18l1.100-6L1.400 7.800l6-.8z"/></svg>
+              <svg class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.500l2.600 5.500 6 .8-4.400 4.200 1.100 6L10 15.100 4.700 18l1.100-6L1.400 7.800l6-.8z"/></svg>
+              <svg class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.500l2.600 5.500 6 .8-4.400 4.200 1.100 6L10 15.100 4.700 18l1.100-6L1.400 7.800l6-.8z"/></svg>
+              <svg class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.500l2.600 5.500 6 .8-4.400 4.200 1.100 6L10 15.100 4.700 18l1.100-6L1.400 7.800l6-.8z"/></svg>
+              <svg class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.500l2.600 5.500 6 .8-4.400 4.200 1.100 6L10 15.100 4.700 18l1.100-6L1.400 7.800l6-.8z"/></svg>
+            </div>
+            <blockquote class="mt-5 flex-1 text-lg leading-relaxed text-white/90">
+              "We traveled with two teenagers and a set of grandparents. The Kathmandu and Pokhara itinerary was perfectly paced, and every hotel and driver was exactly as promised. Planning was effortless."
+            </blockquote>
+            <figcaption class="mt-6 flex items-center gap-3">
+              <span class="grid h-11 w-11 place-items-center rounded-full bg-pine font-semibold">DK</span>
+              <span><span class="block font-semibold">The Kowalski family</span><span class="block text-sm text-white/60">Heritage & Pokhara Tour</span></span>
+            </figcaption>
+          </figure>
+
+          <figure class="flex flex-col rounded-2xl bg-white/5 p-8 ring-1 ring-white/10 md:col-span-2 lg:col-span-1">
+            <div class="flex gap-1 text-saffron" aria-label="5 out of 5 stars">
+              <svg class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.500l2.600 5.500 6 .8-4.400 4.200 1.100 6L10 15.100 4.700 18l1.100-6L1.400 7.800l6-.8z"/></svg>
+              <svg class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.500l2.600 5.500 6 .8-4.400 4.200 1.100 6L10 15.100 4.700 18l1.100-6L1.400 7.800l6-.8z"/></svg>
+              <svg class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.500l2.600 5.500 6 .8-4.400 4.200 1.100 6L10 15.100 4.700 18l1.100-6L1.400 7.800l6-.8z"/></svg>
+              <svg class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.500l2.600 5.500 6 .8-4.400 4.200 1.100 6L10 15.100 4.700 18l1.100-6L1.400 7.800l6-.8z"/></svg>
+              <svg class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.500l2.600 5.500 6 .8-4.400 4.200 1.100 6L10 15.100 4.700 18l1.100-6L1.400 7.800l6-.8z"/></svg>
+            </div>
+            <blockquote class="mt-5 flex-1 text-lg leading-relaxed text-white/90">
+              "I booked the Annapurna Circuit solo and was matched with a small group. The team handled my permits, my gear questions and a mid-trek change of plans without any fuss. I'm already planning my return."
+            </blockquote>
+            <figcaption class="mt-6 flex items-center gap-3">
+              <span class="grid h-11 w-11 place-items-center rounded-full bg-saffron font-semibold text-ink">TH</span>
+              <span><span class="block font-semibold">Tomás H.</span><span class="block text-sm text-white/60">Annapurna Circuit</span></span>
+            </figcaption>
+          </figure>
+        </div>
+        <p class="mt-8 text-center text-xs text-white/40">Sample reviews. Replace with your real customer testimonials before launch.</p>
+      </div>
+    </section>
+
+    <!-- CONTACT CTA -->
+    <section id="contact" class="relative scroll-mt-20 overflow-hidden bg-crimson text-white">
+      <div class="prayer-flags absolute left-0 right-0 top-0 h-1.5"></div>
+      <svg class="absolute -bottom-1 left-0 w-full h-32 opacity-20" viewBox="0 0 1440 200" preserveAspectRatio="none" aria-hidden="true"><path d="M0 200V120l160-70 140 60 180-90 180 100 170-60 200 70 210-40v210z" fill="#fff"/></svg>
+      <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20 sm:py-24">
+        <div class="grid gap-12 lg:grid-cols-2 lg:items-center">
+          <div>
+            <h2 class="font-display text-3xl sm:text-5xl font-semibold tracking-tight">Ready to see Nepal? Let's plan it together.</h2>
+            <p class="mt-5 max-w-xl text-lg text-white/90">Tell us when you'd like to travel and what excites you. A local trip expert will reply within 24 hours with a free, no-obligation itinerary.</p>
+            <ul class="mt-8 space-y-4 text-white/95">
+              <li class="flex items-center gap-3"><span class="grid h-10 w-10 place-items-center rounded-full bg-white/15"><svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3l2 5-2.500 1.500a11 11 0 005.500 5.500L15 13l5 2v3a2 2 0 01-2 2A15 15 0 013 5z"/></svg></span><a href="tel:+9779800000000" class="hover:underline">+977 980-000-0000</a></li>
+              <li class="flex items-center gap-3"><span class="grid h-10 w-10 place-items-center rounded-full bg-white/15"><svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 6h18v12H3zM3 7l9 7 9-7"/></svg></span><a href="mailto:hello@himaltrails.example" class="hover:underline">hello@himaltrails.example</a></li>
+              <li class="flex items-center gap-3"><span class="grid h-10 w-10 place-items-center rounded-full bg-white/15"><svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-5.300-7-11a7 7 0 0114 0c0 5.700-7 11-7 11z"/><circle cx="12" cy="10" r="2.500"/></svg></span>Thamel, Kathmandu, Nepal</li>
+            </ul>
+          </div>
+
+          <form class="rounded-2xl bg-white p-6 sm:p-8 text-ink shadow-2xl" onsubmit="event.preventDefault(); this.reset(); document.getElementById('formNote').classList.remove('hidden');">
+            <h3 class="font-display text-2xl font-semibold">Request a free itinerary</h3>
+            <div class="mt-6 grid gap-4 sm:grid-cols-2">
+              <div>
+                <label for="name" class="mb-1.5 block text-sm font-medium">Full name</label>
+                <input id="name" type="text" required autocomplete="name" class="w-full rounded-xl border border-slate-300 px-4 py-3 focus:border-crimson focus:outline-none focus:ring-2 focus:ring-crimson/20" />
+              </div>
+              <div>
+                <label for="email" class="mb-1.5 block text-sm font-medium">Email</label>
+                <input id="email" type="email" required autocomplete="email" class="w-full rounded-xl border border-slate-300 px-4 py-3 focus:border-crimson focus:outline-none focus:ring-2 focus:ring-crimson/20" />
+              </div>
+              <div>
+                <label for="interest" class="mb-1.5 block text-sm font-medium">Interested in</label>
+                <select id="interest" class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 focus:border-crimson focus:outline-none focus:ring-2 focus:ring-crimson/20">
+                  <option>Trekking</option><option>Cultural tour</option><option>Wildlife safari</option><option>Pilgrimage</option><option>Not sure yet</option>
+                </select>
+              </div>
+              <div>
+                <label for="people" class="mb-1.5 block text-sm font-medium">Travelers</label>
+                <input id="people" type="number" min="1" value="2" class="w-full rounded-xl border border-slate-300 px-4 py-3 focus:border-crimson focus:outline-none focus:ring-2 focus:ring-crimson/20" />
+              </div>
+              <div class="sm:col-span-2">
+                <label for="msg" class="mb-1.5 block text-sm font-medium">Tell us about your trip</label>
+                <textarea id="msg" rows="3" class="w-full rounded-xl border border-slate-300 px-4 py-3 focus:border-crimson focus:outline-none focus:ring-2 focus:ring-crimson/20"></textarea>
+              </div>
+            </div>
+            <button type="submit" class="mt-6 w-full rounded-xl bg-ink px-6 py-4 font-semibold text-white hover:bg-crimson transition">Send my request</button>
+            <p id="formNote" class="hidden mt-4 rounded-lg bg-pine/10 px-4 py-3 text-sm text-pine" role="status">Thank you. We'll be in touch within 24 hours.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#0d1730] text-white/70">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-14">
+      <div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+        <div>
+          <p class="font-display text-2xl font-semibold text-white">Himal Trails Nepal</p>
+          <p class="mt-3 text-sm leading-relaxed">Locally owned travel company offering treks, tours and cultural journeys across Nepal since 2011.</p>
+        </div>
+        <div>
+          <p class="text-sm font-semibold uppercase tracking-wider text-white">Explore</p>
+          <ul class="mt-4 space-y-2 text-sm">
+            <li><a class="hover:text-white" href="#packages">Tour packages</a></li>
+            <li><a class="hover:text-white" href="#destinations">Destinations</a></li>
+            <li><a class="hover:text-white" href="#why-us">Why choose us</a></li>
+            <li><a class="hover:text-white" href="#reviews">Reviews</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="text-sm font-semibold uppercase tracking-wider text-white">Popular treks</p>
+          <ul class="mt-4 space-y-2 text-sm">
+            <li><a class="hover:text-white" href="#packages">Everest Base Camp</a></li>
+            <li><a class="hover:text-white" href="#packages">Annapurna Circuit</a></li>
+            <li><a class="hover:text-white" href="#packages">Langtang Valley</a></li>
+            <li><a class="hover:text-white" href="#packages">Chitwan Safari</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="text-sm font-semibold uppercase tracking-wider text-white">Contact</p>
+          <ul class="mt-4 space-y-2 text-sm">
+            <li>Thamel, Kathmandu</li>
+            <li><a class="hover:text-white" href="tel:+9779800000000">+977 980-000-0000</a></li>
+            <li><a class="hover:text-white" href="mailto:hello@himaltrails.example">hello@himaltrails.example</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="mt-12 flex flex-col gap-3 border-t border-white/10 pt-6 text-sm sm:flex-row sm:items-center sm:justify-between">
+        <p>&copy; <span id="year">2026</span> Himal Trails Nepal. All rights reserved.</p>
+        <p>Namaste. Travel responsibly.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu
+    const btn = document.getElementById('menuBtn');
+    const menu = document.getElementById('mobileMenu');
+    const iconOpen = document.getElementById('iconOpen');
+    const iconClose = document.getElementById('iconClose');
+    function toggleMenu(force) {
+      const open = typeof force === 'boolean' ? force : menu.classList.contains('hidden');
+      menu.classList.toggle('hidden', !open);
+      iconOpen.classList.toggle('hidden', open);
+      iconClose.classList.toggle('hidden', !open);
+      btn.setAttribute('aria-expanded', String(open));
+    }
+    btn.addEventListener('click', () => toggleMenu());
+    menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => toggleMenu(false)));
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
